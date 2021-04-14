@@ -1,5 +1,3 @@
-# Getting Started
-
 XDocReport give you the capability to **generate report from docx** files by using **template engine syntax** (Freemarker) and **convert it to another format** (PDF). 
 
 This guide provides information about: 
