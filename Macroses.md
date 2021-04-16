@@ -83,4 +83,4 @@ Date format is `yyyy-MM-dd`
 
 ### Other syntaxes
 
-An alternative for Freemarker syntax is Velocity syntax. By default the service uses only Freemarker syntax but you can change it in the service implementation. For this it's enough to replace TemplateEngineKind.Freemarker in TemplateControllerImpl.kt to Velocity and recompile the service.
+An alternative for Freemarker syntax is Velocity syntax. By default the service uses only Freemarker syntax but you can change it in the service implementation. For this it's enough to replace TemplateEngineKind.Freemarker in TemplateControllerImpl.kt to TemplateEngineKind.Velocity and recompile the service.
