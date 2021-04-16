@@ -26,6 +26,7 @@ First, let us consider main macroses types:
 * reserved macroses
 
 **Common macroses**
+
 To create it you need to create MergeField with following name: `${field}` where _field_ is a macros name and at the same time a http request parameter name that we use in report generation request.
 
 **Sql request single value macroses**
